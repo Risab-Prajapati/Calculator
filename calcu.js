@@ -12,7 +12,7 @@ buttons.forEach(function (button) {
     if (e.target.innerText === "=") {
       try {
         // string = eval(string); The string type is a number
-        string = eval(string).toString();
+        string = eval(string);
         console.log(typeof string);
 
         input.value = string;
